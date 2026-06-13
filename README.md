@@ -6,6 +6,8 @@ minimalist philosophy of **Tsoding's Gruber-Darker** theme.
 Dark-first, but every color is chosen to work equally well on a light
 background — only the surface values change.
 
+<img width="2183" height="1234" alt="Image" src="https://github.com/user-attachments/assets/397a6d5b-df7e-4f50-a116-3254d4470445" />
+
 ---
 
 ## Philosophy
