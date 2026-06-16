@@ -57,6 +57,7 @@ function M.colorscheme()
   end
   if vim.fn.exists("syntax_on") then
     vim.cmd("syntax reset")
+    vim.cmd("syntax enable")
   end
 
   vim.o.termguicolors = true
